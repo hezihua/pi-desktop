@@ -1,0 +1,7 @@
+allowBuilds:
+  '@agegr/pi-web': true
+  electron: true
+  esbuild: true
+  node-pty: true
+  protobufjs: true
+  sharp: true
